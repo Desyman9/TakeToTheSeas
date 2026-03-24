@@ -1,0 +1,66 @@
+{
+  "item.tttsea.prismarine_handle": "Prismarine Handle",
+  "item.tttsea.petrified_coral_chunk": "Petrified Coral Chunk",
+
+  "item.tttsea.neptunium": "Neptunium Ingot",
+  "item.tttsea.neptunium_upgrade_smithing_template": "Neptunium Upgrade",
+  "item.tttsea.neptunium_scrap": "Neptunium Scrap",
+
+  "item.tttsea.neptunium_sword": "Neptunium Cutlass",
+  "item.tttsea.neptunium_pickaxe": "Neptunium Pickaxe",
+  "item.tttsea.neptunium_axe": "Neptunium Battle Axe",
+  "item.tttsea.neptunium_shovel": "Neptunium Shovel",
+  "item.tttsea.neptunium_hoe": "Neptunium Hoe",
+
+  "item.tttsea.pirate_cutlass": "Pirate Cutlass",
+  "item.tttsea.flintlock": "Flintlock Pistol",
+  "item.tttsea.dubloon": "Dubloon",
+  "item.tttsea.hook": "Hook Hand",
+  "item.tttsea.harpoon": "Harpoon",
+  "item.tttsea.sculkolodon_spawn_egg": "Sculkolodon Spawn Egg",
+  "item.tttsea.sculk_fang": "Sculk Fang",
+  "item.tttsea.sculk_fang_necklace": "Sculk Fang Necklace",
+
+  "block.tttsea.desy_plush": "Desy Plush",
+  "block.tttsea.fryingpan": "Frying Pan",
+  "item.tttsea.pancake": "Pancake",
+  "item.tttsea.pancake_batter": "Pancake Batter",
+
+  "block.tttsea.palm_log": "Palm Log",
+  "block.tttsea.palm_wood": "Palm Wood",
+  "block.tttsea.stripped_palm_log": "Stripped Palm Log",
+  "block.tttsea.stripped_palm_wood": "Stripped Palm Wood",
+  "block.tttsea.palm_leaves": "Palm Leaves",
+  "block.tttsea.palm_sapling": "Palm Sapling",
+  "block.tttsea.palm_stairs": "Palm Stairs",
+  "block.tttsea.palm_slab": "Palm Slab",
+  "block.tttsea.palm_button": "Palm Button",
+  "block.tttsea.palm_fence": "Palm Fence",
+  "block.tttsea.palm_planks": "Palm Planks",
+  "block.tttsea.palm_fence_gate": "Palm FenceGate",
+  "block.tttsea.palm_pressure_plate": "Palm Pressureplate",
+  "block.tttsea.palm_door": "Palm Door",
+  "block.tttsea.palm_trapdoor": "Palm Trapdoor",
+  "block.tttsea.wavy_sand": "Wavy Sand",
+
+  "block.tttsea.vine_coral_block": "Vine Coral Block",
+  "block.tttsea.dead_vine_coral_block": "Dead Vine Coral Block",
+  "block.tttsea.kelp_bundle": "Bundle of Kelp",
+  "block.tttsea.nautilus_crate": "Nautilus Crate",
+  "block.tttsea.polished_andesite_pedestal": "Polished Andesite Pedestal",
+
+  "block.tttsea.neptunium_block": "Block Of Neptunium",
+  "block.tttsea.neptunium_ore": "Neptunium Ore",
+  "block.tttsea.neptunium_deepslate_ore": "Neptunium Deepslate Ore",
+
+  "block.tttsea.prismarine_crystal": "Prismarine Crystal",
+  "block.tttsea.prismarine_pillar": "Prismarine Pillar",
+  "block.tttsea.chiseled_prismarine_bricks": "Chiseled Prismarine Bricks",
+
+  "sounds.tttsea.plushie_squeak": "Plushie Squeaks",
+
+  "entity.mccourse,sculkolodon": "Sculkolodon",
+
+  "creativetab.tttsea.taketotheseas": "Take To The Seas"
+}
+

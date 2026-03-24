@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left",
+  "textures": {
+    "bottom": "tttsea:block/palm_door_bottom",
+    "top": "tttsea:block/palm_door_top"
+  }
+}

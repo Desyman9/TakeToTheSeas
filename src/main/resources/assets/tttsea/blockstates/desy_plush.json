@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tttsea:block/desy_plush"
+    },
+    "facing=south": {
+      "model": "tttsea:block/desy_plush",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "tttsea:block/desy_plush",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "tttsea:block/desy_plush",
+      "y": 270
+    }
+  }
+}

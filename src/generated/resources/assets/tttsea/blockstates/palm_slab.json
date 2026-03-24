@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "tttsea:block/palm_slab"
+    },
+    "type=double": {
+      "model": "tttsea:block/palm_planks"
+    },
+    "type=top": {
+      "model": "tttsea:block/palm_slab_top"
+    }
+  }
+}

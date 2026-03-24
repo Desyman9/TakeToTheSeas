@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,hot=true": {
+      "model": "tttsea:block/fryingpan_hot"
+    },
+    "facing=south,hot=true": {
+      "model": "tttsea:block/fryingpan_hot",
+      "y": 180
+    },
+    "facing=east,hot=true": {
+      "model": "tttsea:block/fryingpan_hot",
+      "y": 90
+    },
+    "facing=west,hot=true": {
+      "model": "tttsea:block/fryingpan_hot",
+      "y": 270
+    },
+    "facing=north,hot=false": {
+      "model": "tttsea:block/fryingpan"
+    },
+    "facing=south,hot=false": {
+      "model": "tttsea:block/fryingpan",
+      "y": 180
+    },
+    "facing=east,hot=false": {
+      "model": "tttsea:block/fryingpan",
+      "y": 90
+    },
+    "facing=west,hot=false": {
+      "model": "tttsea:block/fryingpan",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:diamond"
+    },
+    "B": {
+      "item": "tttsea:neptunium_upgrade_smithing_template"
+    },
+    "C": {
+      "item": "minecraft:prismarine"
+    }
+  },
+  "pattern": [
+    "ABA",
+    "ACA",
+    "AAA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "tttsea:neptunium_upgrade_smithing_template"
+  }
+}

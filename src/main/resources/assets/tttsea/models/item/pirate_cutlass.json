@@ -1,0 +1,18 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "tttsea:item/pirate_cutlass_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "tttsea:item/pirate_cutlass_2d"
+    },
+    "ground": {
+      "parent": "tttsea:item/pirate_cutlass_2d"
+    },
+    "fixed": {
+      "parent": "tttsea:item/pirate_cutlass_3d"
+    }
+  }
+}

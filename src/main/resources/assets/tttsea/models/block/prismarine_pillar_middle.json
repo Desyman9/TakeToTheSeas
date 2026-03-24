@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "tttsea:block/prismarine_pillar_top_bottom",
+    "side": "tttsea:block/prismarine_pillar_middle"
+  }
+}

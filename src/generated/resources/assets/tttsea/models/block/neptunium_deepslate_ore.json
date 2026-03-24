@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "tttsea:block/neptunium_deepslate_ore"
+  }
+}

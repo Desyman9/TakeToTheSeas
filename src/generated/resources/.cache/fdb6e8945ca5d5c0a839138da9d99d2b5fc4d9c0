@@ -1,0 +1,26 @@
+// 1.21.1	2026-01-18T16:56:41.5119833	Tags for minecraft:item mod id tttsea
+256fa1aee2d074440331defbdc17a3a1258b221c data/curios/tags/item/hands.json
+a086b3559f9a1d978e02f7982e30e11b5798c781 data/curios/tags/item/necklace.json
+3e6ab494da2059d138d30d29f08acfcd0992eeae data/c/tags/item/fences.json
+3e6ab494da2059d138d30d29f08acfcd0992eeae data/c/tags/item/fences/wooden.json
+83fafea00b3b1823b0f42ceae230edae0a3565ce data/c/tags/item/fence_gates.json
+83fafea00b3b1823b0f42ceae230edae0a3565ce data/c/tags/item/fence_gates/wooden.json
+bfcf44074e2f8ac3fd88c6aa8431430e420b4b40 data/minecraft/tags/item/buttons.json
+376e0ecd15f5e56d219fcebd34469c5e048477c9 data/minecraft/tags/item/completes_find_tree_tutorial.json
+2d94ab87cf8242fa2e2fc1f93c9ee32b9b25acd6 data/minecraft/tags/item/doors.json
+3e6ab494da2059d138d30d29f08acfcd0992eeae data/minecraft/tags/item/fences.json
+83fafea00b3b1823b0f42ceae230edae0a3565ce data/minecraft/tags/item/fence_gates.json
+376e0ecd15f5e56d219fcebd34469c5e048477c9 data/minecraft/tags/item/logs.json
+376e0ecd15f5e56d219fcebd34469c5e048477c9 data/minecraft/tags/item/logs_that_burn.json
+45a5334712cb928bad708230c524976e14b9b057 data/minecraft/tags/item/planks.json
+22f5f1683b68158ed91c651b866c54bfc17fb6d9 data/minecraft/tags/item/slabs.json
+40fa4b3adf695f4d1e53f170c71628eff988df2c data/minecraft/tags/item/stairs.json
+25c4710a6bceb1e792c3f36c283d8701dc21044b data/minecraft/tags/item/trapdoors.json
+bfcf44074e2f8ac3fd88c6aa8431430e420b4b40 data/minecraft/tags/item/wooden_buttons.json
+2d94ab87cf8242fa2e2fc1f93c9ee32b9b25acd6 data/minecraft/tags/item/wooden_doors.json
+3e6ab494da2059d138d30d29f08acfcd0992eeae data/minecraft/tags/item/wooden_fences.json
+ef4b9c65527e0f60d884149a5cbb56a0fa667b90 data/minecraft/tags/item/wooden_pressure_plates.json
+22f5f1683b68158ed91c651b866c54bfc17fb6d9 data/minecraft/tags/item/wooden_slabs.json
+40fa4b3adf695f4d1e53f170c71628eff988df2c data/minecraft/tags/item/wooden_stairs.json
+25c4710a6bceb1e792c3f36c283d8701dc21044b data/minecraft/tags/item/wooden_trapdoors.json
+376e0ecd15f5e56d219fcebd34469c5e048477c9 data/tttsea/tags/item/palm_logs.json

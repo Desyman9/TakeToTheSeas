@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "tttsea:sculked_abyss",
+    "minecraft:deep_ocean"
+  ],
+  "features": "tttsea:neptunium_ore_placed",
+  "step": "underground_ores"
+}

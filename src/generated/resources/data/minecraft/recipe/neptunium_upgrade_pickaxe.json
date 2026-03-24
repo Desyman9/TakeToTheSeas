@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "tttsea:neptunium"
+  },
+  "base": {
+    "item": "minecraft:diamond_pickaxe"
+  },
+  "result": {
+    "count": 1,
+    "id": "tttsea:neptunium_pickaxe"
+  },
+  "template": {
+    "item": "tttsea:neptunium_upgrade_smithing_template"
+  }
+}

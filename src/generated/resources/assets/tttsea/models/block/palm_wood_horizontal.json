@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "tttsea:block/palm_log",
+    "side": "tttsea:block/palm_log"
+  }
+}

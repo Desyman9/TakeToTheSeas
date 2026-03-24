@@ -1,0 +1,12 @@
+{
+  "plushie_squeak": {
+    "subtitle": "sounds.tttsea.plushie_squeak",
+    "sounds": [
+      "tttsea:plushie_squeak_1",
+      "tttsea:plushie_squeak_2",
+      "tttsea:plushie_squeak_3",
+      "tttsea:plushie_squeak_4"
+
+    ]
+  }
+}

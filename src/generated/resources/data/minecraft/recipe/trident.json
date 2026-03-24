@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:heart_of_the_sea"
+    },
+    "B": {
+      "item": "tttsea:petrified_coral_chunk"
+    },
+    "C": {
+      "item": "tttsea:prismarine_handle"
+    }
+  },
+  "pattern": [
+    " BB",
+    " AB",
+    "C  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:trident"
+  }
+}

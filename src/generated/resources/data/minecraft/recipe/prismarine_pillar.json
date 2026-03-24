@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "A": {
+      "item": "minecraft:prismarine_bricks"
+    },
+    "B": {
+      "item": "minecraft:prismarine_brick_slab"
+    }
+  },
+  "pattern": [
+    "B",
+    "A",
+    "B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "tttsea:prismarine_pillar"
+  }
+}

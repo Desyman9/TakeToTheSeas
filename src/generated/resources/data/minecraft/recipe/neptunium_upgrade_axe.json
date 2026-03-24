@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "tttsea:neptunium"
+  },
+  "base": {
+    "item": "minecraft:diamond_axe"
+  },
+  "result": {
+    "count": 1,
+    "id": "tttsea:neptunium_axe"
+  },
+  "template": {
+    "item": "tttsea:neptunium_upgrade_smithing_template"
+  }
+}

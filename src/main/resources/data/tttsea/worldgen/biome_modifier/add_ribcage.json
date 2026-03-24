@@ -1,0 +1,5 @@
+{
+  "type": "neoforge:add_structures",
+  "biomes": "tttsea:sculked_abyss",
+  "structures": "tttsea:ribcage"
+}

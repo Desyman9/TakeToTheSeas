@@ -1,0 +1,6 @@
+{
+	"parent": "tttsea:block/fryingpan",
+	"textures": {
+		"0": "tttsea:block/fryingpan_hot"
+	}
+}

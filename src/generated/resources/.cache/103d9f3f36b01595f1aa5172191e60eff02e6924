@@ -1,0 +1,9 @@
+// 1.21.1	2026-01-19T14:30:59.0357676	Registries
+64f91cb484d00181bd779aa02c39f6c7f313adf7 data/tttsea/neoforge/biome_modifier/add_neptunium_ore.json
+8e879de548bbd2bd1b9db7cb11c37b23bdba1c5a data/tttsea/neoforge/biome_modifier/add_tree_palm.json
+92b0a91379247da180006bf7610449d2a0e2e8d8 data/tttsea/worldgen/biome/sculked_abyss.json
+bbb08022da610ebc3303cee21daabf5096111a40 data/tttsea/worldgen/biome/tropical_beach.json
+60851d9d4a30abc08222aed581d62c311cee84f7 data/tttsea/worldgen/configured_feature/neptunium_ore.json
+bc91708bb38d6d37dbe75caa9dd0f472b3c4ceef data/tttsea/worldgen/configured_feature/palm.json
+77bbd9424a7561839c7065923a2f9563550ee400 data/tttsea/worldgen/placed_feature/neptunium_ore_placed.json
+48c8c698c185e248af7d03cc5440ad4ce38ba048 data/tttsea/worldgen/placed_feature/palm_placed.json

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "tttsea:block/nautilus_crate_bottom",
+    "side": "tttsea:block/nautilus_crate",
+    "top": "tttsea:block/nautilus_crate_top"
+  }
+}

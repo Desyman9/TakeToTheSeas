@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "tag": "tttsea:palm_logs"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "tttsea:palm_planks"
+  }
+}

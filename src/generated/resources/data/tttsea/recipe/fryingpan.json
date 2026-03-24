@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:leather"
+    },
+    "B": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    " BB",
+    " BB",
+    "A  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "tttsea:fryingpan"
+  }
+}

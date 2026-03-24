@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "tttsea:neptunium_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "tttsea:neptunium"
+  }
+}
